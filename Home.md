@@ -2,9 +2,9 @@
 
 This wiki is intended to be used to document any changes made over time to the theme. 
 
-**Changelog:
+**Changelog:**
 
-**January 15th to 30th 2022**
+### January 15th to 30th 2022
 
 Various changes to the theme during this period based on the project "phase 1" of renovating some critical areas of the theme. 
 
